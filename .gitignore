@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+temp_render.dxf
+.venv/
+.env
+.streamlit/
